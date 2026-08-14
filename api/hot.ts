@@ -5,7 +5,7 @@
  * after expiry refreshes the upstream sources; visitors inside the cache window
  * only read the cached response.
  */
-import { getHotData } from '../server/sources'
+import { getHotData } from '../server/sources.js'
 
 const CACHE_SECONDS = 5 * 60
 const STALE_SECONDS = 60
